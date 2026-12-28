@@ -4,6 +4,8 @@
 
 One self-contained HTML file. No build step, no dependencies, no backend, and no data leaves the browser.
 
+**Live demo:** https://hm47-vc.github.io/evenly/
+
 ![Evenly — tip and bill splitter preview](assets/preview.png)
 
 ## Highlights
@@ -20,7 +22,7 @@ One self-contained HTML file. No build step, no dependencies, no backend, and no
 
 Open `index.html` in any modern browser, or double-click it from your file manager. That's it.
 
-To put it online, drop `index.html` on any static host (GitHub Pages, Netlify, Cloudflare Pages, S3, and so on).
+It is also published with GitHub Pages at **https://hm47-vc.github.io/evenly/**. To host it elsewhere, drop `index.html` on any static host (Netlify, Cloudflare Pages, S3, and so on).
 
 Try the defaults: `$86.40` bill, `20%` tip, `4` people → `$17.28` tip, `$103.68` total, `$25.92` each.
 
