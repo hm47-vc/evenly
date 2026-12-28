@@ -76,5 +76,10 @@ evenly/
 ├── index.html          # the whole app: markup, styles, script, and fonts
 ├── assets/
 │   └── preview.png     # screenshot used in this README
+├── LICENSE             # MIT License
 └── README.md
 ```
+
+## License
+
+Released under the [MIT License](LICENSE) © 2026 hm47-vc. You are free to use, copy, modify, merge, publish, distribute, sublicense, and sell copies of this software, provided the copyright and permission notice are included in all copies.
